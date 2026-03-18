@@ -6,7 +6,7 @@ function checkHeat() {
 
     // Validation
     if (isNaN(temp) || isNaN(humid)) {
-        alert("Please enter valid numbers!");
+        alert("Enter valid numbers.");
         return;
     }
 
@@ -14,7 +14,7 @@ function checkHeat() {
     // HeatIndex = temp + (0.33 * humidity) - 4
     var heatIndex = temp + (0.33 * humid) - 4;
 
-    // 3. Conditional Statements (Switch True)
+    // 3. Conditional Statements (Switch is True)
     switch (true) {
         case (heatIndex <= 27):
             status = "Comfortable / Cool";

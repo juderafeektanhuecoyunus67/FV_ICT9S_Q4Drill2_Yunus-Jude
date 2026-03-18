@@ -1,4 +1,4 @@
-/* FORCE EVERYTHING TO COURIER NEW */
+/* All fonts are courier new */
 * {
     font-family: 'Courier New', Courier, monospace !important;
 }
@@ -10,7 +10,7 @@ body {
     padding: 0;
 }
 
-/* THE BOX STYLE */
+/* The middle container part */
 .custom-card {
     background-color: #000000 !important; /* Very Dark Grey */
     width: 400px;
